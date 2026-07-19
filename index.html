@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Ginna's Weather App Homepage</title>
+
+    <style>
+        /* Universal selector: applies basic settings to the full page */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Body background uses colour, image pattern, repeat, position, and attachment */
+        body {
+            background-color: #348fc3;
+            background-image: radial-gradient(circle, rgb(152, 200, 244) 1px, transparent 18px);
+            background-size: 40px 40px;
+            background-repeat: repeat;
+            background-position: top center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: rgb(176, 232, 242);
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: rgb(176, 232, 242);
+        }
+
+        .weather-card {
+            width: 400px;
+            border: 3px solid rgb(212, 228, 252);
+            border-radius: 20px;
+            background-image: linear-gradient(to bottom right, #2983fa, #a9d7f3);
+            background-position: center;
+        }
+
+        .weather-icon {
+            font-size: 70px;
+            animation: floatCloud 3s infinite alternate;
+        }
+
+        #temperature {
+            font-size: 48px;
+            font-weight: bold;
+            color: #f5f2db;
+        }
+
+        .details {
+            font-size: 18px;
+            color: rgb(200, 240, 247);
+        }
+
+        .forecast-section {
+            width: 600px;
+            border: 3px solid rgb(212, 228, 252);
+            border-radius: 15px;
+            background-image: radial-gradient(circle, rgb(152, 200, 244), #add8e6);
+            background-position: center;
+            color: #668fb7;
+        }
+
+        .forecast-title {
+            color: #335e89;
+        }
+
+        .day {
+            border: 2px solid #034378;
+            font-size: 17px;
+            color: #335e89;
+        }
+
+        /* Group selector: styles both headings together */
+        h2,
+        h3 {
+            color: rgb(25, 63, 103);
+        }
+
+        /* CSS animation using @keyframes */
+        @keyframes floatCloud {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(20px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Weather App Homepage</h1>
+
+    <p class="subtitle">
+        Check today's weather and plan your day better.
+    </p>
+
+    <div class="weather-card">
+        <h2>Today's Weather</h2>
+
+        <div class="weather-icon">Sun</div>
+
+        <p id="temperature">26°C</p>
+
+        <p class="details">City: Nairobi</p>
+        <p class="details">Condition: Partly Sunny</p>
+        <p class="details">Humidity: 48%</p>
+        <p class="details">Wind Speed: 8 km/h</p>
+    </div>
+
+    <h2>Weekly Forecast</h2>
+
+    <div class="forecast-section">
+        <h3 class="forecast-title">Next 5 Days</h3>
+
+        <p class="day">Monday: Light Rain - 24°C</p>
+        <p class="day">Tuesday: Mostly Cloudy - 24°C</p>
+        <p class="day">Wednesday: Partly Sunny - 24°C</p>
+        <p class="day">Thursday: Light Rain - 24°C</p>
+        <p class="day">Friday: Mostly Cloudy - 24°C</p>
+    </div>
+
+</body>
+
+</html>
